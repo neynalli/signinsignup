@@ -1,0 +1,10 @@
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\bin\Debug\Sign in & Sign up.exe.config
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\bin\Debug\Sign in & Sign up.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\bin\Debug\Sign in & Sign up.pdb
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign in & Sign up.csproj.AssemblyReference.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign_in___Sign_up.Form1.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign_in___Sign_up.Properties.Resources.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign in & Sign up.csproj.GenerateResource.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign in & Sign up.csproj.CoreCompileInputs.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign in & Sign up.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\Sign-in-Sign-up-master\Sign-in-Sign-up-master\Sign in & Sign up\obj\Debug\Sign in & Sign up.pdb
