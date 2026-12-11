@@ -27,9 +27,3 @@ This project was created to practice **C# Windows Forms, event handling, input v
 * Password hashing
 * Forgot password functionality
 * Improved UI and validation
-
-## Author
-
-**btwkoch778**
-
-[GitHub](https://github.com/btwkoch778)
